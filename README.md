@@ -148,4 +148,14 @@ Licensed under the Apache License, Version 2.0. See [LICENSE](LICENSE) for detai
 
 ## Related Templates
 
-- **Workspace Template**: [rust-template](https://github.com/itscheems/rust-template) - For multi-crate workspace projects
+Part of a small family of project templates by [@itscheems](https://github.com/itscheems). Pick the one matching your project shape:
+
+|          | Single-package / single-module    | Multi-package / multi-module monorepo            |
+| -------- | --------------------------------- | ------------------------------------------------ |
+| **Rust** | [`simple-rust-template`][srt]     | [`rust-template`][rt] — Cargo workspace          |
+| **Go**   | [`simple-golang-template`][sgt]   | [`golang-template`][gt] — `go.work` multi-module |
+
+[srt]: https://github.com/itscheems/simple-rust-template
+[rt]:  https://github.com/itscheems/rust-template
+[sgt]: https://github.com/itscheems/simple-golang-template
+[gt]:  https://github.com/itscheems/golang-template
